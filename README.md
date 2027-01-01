@@ -11,3 +11,10 @@ A simple Python-based network discovery and SYN port-scan monitoring tool built 
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
+
+## Usage
+
+## powershell
+python scanner.py -m arp -t 192.168.8.0/24
+python scanner.py -m syn
+
